@@ -1,0 +1,248 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+
+}
+:root {
+    --main-color: #7F22FE;
+}
+.text-main{
+    color: #7F22FE;
+}
+.gradiant_burble{
+    background: linear-gradient(to left top ,#5737F7 ,#7927FD);
+}
+.fw-500{
+    font-weight: 500;
+}
+.fw-600{
+    font-weight: 600;
+}
+
+
+
+/* naaaaaaaaaaaaaaaav */
+.nav{
+    z-index: 100;
+}
+.nav .icon{
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    box-shadow: 0px 3px 10px #cfbceb ;
+
+}
+span.hub{
+    color: #7f22fe;
+}
+.nav .avatar{
+    width: 36px;
+    height: 36px;
+}
+.tools button{
+    transition: 0.2s;
+    &:hover{
+        box-shadow: 0 3px 3px #ac71ff ;
+        transform: translateY(-3px);
+    }
+}
+.tools span i{
+    transition: 0.2s;
+    &:hover{
+        color: black !important;
+        cursor: pointer;
+    }
+}
+
+/* number contact */
+.total_contact .icon{
+    width: 44px;
+    height: 44px;
+}
+.total_contact .total,
+.total_contact .favorites,
+.total_contact .emergency{
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+}   
+
+/* contacts */
+.contacts input{
+    background-image: url("https://cdn-icons-png.flaticon.com/512/622/622669.png");
+    background-repeat: no-repeat;
+    background-position: 15px center;
+    background-size: 18px;
+    padding-left: 3rem !important;
+    outline:0 ;
+    transition: 0.2s;
+    border: 1px solid #ebebeb !important;
+    &:focus{
+        border: 1px solid #7d28f3 !important;
+    }
+}
+.contacts .contact .fav-icon,
+.contacts .contact .eme-icon{
+    width: 20px;
+    height: 20px;
+}
+.contacts .contact .fav-icon{
+    top: -4px;
+    right: -4px;
+}
+.contacts .contact .eme-icon{
+    bottom: -4px;
+    right: -4px;
+}
+
+.contacts .contact{
+    border: 1px solid rgb(226, 226, 226);
+    transition: 0.4s;
+}
+.contacts .contact:hover{
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+.contacts .contact_avatar{
+    width: 56px;
+    height: 56px;
+}
+.contacts .mail_span{
+    background-color: #dfd1f7;
+}
+.contacts .mail_span,
+.contacts .phone_span{
+    width: 28px;
+    height: 28px;
+}
+.contacts .call,
+.contacts .send,
+.contacts .star,
+.contacts .heart{
+    cursor: pointer;
+    width: 36px;
+    height: 36px;
+    background-color: transparent;
+    transition: 0.3s;
+}
+.contacts .call:hover{
+    background-color: rgb(187, 247, 187);
+}
+.contacts .send:hover{
+    background-color: #dfd1f7;
+}
+.contacts .star:hover{
+    background-color: rgb(255, 255, 171);
+}
+.contacts .heart:hover{
+    background-color: rgb(255, 171, 171);
+}
+.contacts .heart,
+.contacts .edit,
+.contacts .heart{
+    transition: 0.3s;
+    cursor: pointer;
+}
+.contacts .heart:hover i{
+        color: rgb(255, 0, 43) !important;
+    
+}
+.contacts .edit:hover i{
+        color: var(--main-color) !important;
+    
+}
+.contacts .delete:hover i{
+        color: red !important;
+    
+}
+
+/* right side */
+.fav-list .bg-warning,
+.eme-list .bg-danger{
+    width: 32px;
+    height: 32px;
+    flex-shrink: 0;
+}
+.fav-contact .char_or_avatar,
+.eme-contact .char_or_avatar{
+    width: 40px;
+    height: 40px;
+}
+.fav-contact .call{
+    transition: 0.3;
+    &:hover{
+        background-color: green !important;
+        i{
+            color: white !important;
+        }
+    }
+}
+.eme-contact .call{
+    transition: 0.3;
+    &:hover{
+        background-color: red !important;
+        i{
+            color: white !important;
+        }
+    }
+}
+
+/* light box */
+.light_box{
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(3px);
+    z-index: 1000;
+}
+.inner::-webkit-scrollbar {
+    display: none;            
+}
+.light_box .inner{
+    width: 570px;
+    height: 630px;
+}
+.light_box .inner .close{
+    cursor: pointer;
+    &:hover i{
+        transition: 0.3s;
+        color: black !important;
+    }
+}
+.light_box .inner .get-photo .profile{
+    width: 96px;
+    height: 96px;
+    flex-shrink: 0;
+}
+
+input[type="file"]+label{
+    cursor: pointer;
+}
+
+.light_box .inner input,
+.light_box .inner select,
+.light_box .inner textarea{
+    outline: 0;
+    transition: 0.3s;
+    border: 1px solid #c5c4c4 !important;
+    &:focus{
+        border: 1px solid #7d28f3 !important;
+    }
+}
+
+.light_box .inner select{
+    appearance: none;
+}
+.light_box .inner textarea{
+    height: 70px;
+    resize: none;
+}
+.light_box .inner input[type="checkbox"]{
+    width: 20px;
+    height: 20px;
+    accent-color: rgb(71, 71, 247);
+}
+
+
+.my-high-zindex {
+    z-index: 99999 !important;
+}

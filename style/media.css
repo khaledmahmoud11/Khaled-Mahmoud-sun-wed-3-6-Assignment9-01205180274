@@ -1,0 +1,264 @@
+@media screen and (max-width:575px) {
+    .fs-xs-7{
+        font-size: 7px !important;
+    }
+    .fs-xs-10{
+        font-size: 10px !important;
+    }
+    .fs-xs-11{
+        font-size: 11px !important;
+    }
+    .fs-xs-12{
+        font-size: 12px !important;
+    }
+    .fs-xs-14{
+        font-size: 14px !important;
+    }
+    .fs-xs-16{
+        font-size: 16px !important;
+    }
+    .fs-xs-18{
+        font-size: 18px !important;
+    }
+    .fs-xs-20{
+        font-size: 20px !important;
+    }
+    .fs-xs-21{
+        font-size: 21px !important;
+    }
+    .fs-xs-24{
+        font-size: 24px !important;
+    }
+    .fs-xs-32{
+        font-size: 32px !important;
+    }
+    .fs-xs-42{
+        font-size: 42px !important;
+    }
+    .lh-xs-15{
+        line-height: 15px !important;
+    }
+    .lh-xs-16{
+        line-height: 16px !important;
+    }
+    .lh-xs-17{
+        line-height: 17px !important;
+    }
+    .lh-xs-18{
+        line-height: 18px !important;
+    }
+    .lh-xs-20{
+        line-height: 20px !important;
+    }
+    .lh-xs-25{
+        line-height: 25px !important;
+    }
+    .lh-xs-28{
+        line-height: 28px !important;
+    }
+    .lh-xs-32{
+        line-height: 32px !important;
+    }
+    .lh-xs-39{
+        line-height: 39px !important;
+    }
+    .lh-xs-42{
+        line-height: 42px !important;
+    }
+}
+@media screen and (min-width:576px) {
+    .nav .icon{
+        width: 44px;
+        height: 44px;
+    }
+    .nav .avatar{
+        width: 40px;
+        height: 40px;
+    }
+    .total_contact .icon{
+        width: 48px;
+        height: 48px;
+    }
+    .fs-sm-7{
+        font-size: 7px !important;
+    }
+    .fs-sm-10{
+        font-size: 10px !important;
+    }
+    .fs-sm-11{
+        font-size: 11px !important;
+    }
+    .fs-sm-12{
+        font-size: 12px !important;
+    }
+    .fs-sm-13{
+        font-size: 13px !important;
+    }
+    .fs-sm-14{
+        font-size: 14px !important;
+    }
+    .fs-sm-15{
+        font-size: 15px !important;
+    }
+    .fs-sm-17{
+        font-size: 17px !important;
+    }
+    .fs-sm-18{
+        font-size: 18px !important;
+    }
+    .fs-sm-19{
+        font-size: 19px !important;
+    }
+    .fs-sm-20{
+        font-size: 20px !important;
+    }
+    .fs-sm-24{
+        font-size: 24px !important;
+    }
+    .fs-sm-28{
+        font-size: 28px !important;
+    }
+    .fs-sm-30{
+        font-size: 30px !important;
+    }
+    .fs-sm-34{
+        font-size: 34px !important;
+    }
+    .fs-sm-45{
+        font-size: 45px !important;
+    }
+    .lh-sm-15{
+        line-height: 15px !important;
+    }
+    .lh-sm-16{
+        line-height: 16px !important;
+    }
+    .lh-sm-17{
+        line-height: 17px !important;
+    }
+    .lh-sm-19{
+        line-height: 19px !important;
+    }
+    .lh-sm-20{
+        line-height: 20px !important;
+    }
+    .lh-sm-21{
+        line-height: 21px !important;
+    }
+    .lh-sm-23{
+        line-height: 23px !important;
+    }
+    .lh-sm-26{
+        line-height: 26px !important;
+    }
+    .lh-sm-28{
+        line-height: 28px !important;
+    }
+    .lh-sm-30{
+        line-height: 30px !important;
+    }
+    .lh-sm-32{
+        line-height: 32px !important;
+    }
+    .lh-sm-36{
+        line-height: 36px !important;
+    }
+    .lh-sm-38{
+        line-height: 38px !important;
+    }
+    .lh-sm-45{
+        line-height: 45px !important;
+    }
+    .lh-sm-56{
+        line-height: 56px !important;
+    }
+}
+@media screen and (min-width:768px) {
+    .fs-md-14{
+        font-size: 14px !important;
+    }
+    .fs-md-16{
+        font-size: 16px !important;
+    }
+    .fs-md-18{
+        font-size: 18px !important;
+    }
+    .fs-md-20{
+        font-size: 20px !important;
+    }
+    .fs-md-24{
+        font-size: 24px !important;
+    }
+    .fs-md-36{
+        font-size: 36px !important;
+    }
+    .fs-md-48{
+        font-size: 48px !important;
+    }
+    .fs-md-20{
+        line-height: 28px !important;
+    }
+    .lh-md-20{
+        line-height: 20px !important;
+    }
+    .lh-md-24{
+        line-height: 24px !important;
+    }
+    .lh-md-28{
+        line-height: 28px !important;
+    }
+    .lh-md-32{
+        line-height: 32px !important;
+    }
+    .lh-md-40{
+        line-height: 40px !important;
+    }
+    .lh-md-48{
+        line-height: 48px !important;
+    }
+    .lh-md-60{
+        line-height: 60px !important;
+    }
+}
+@media screen and (min-width:992px) {
+    .fs-lg-48{
+        font-size: 48px !important;
+    }
+    .fs-lg-60{
+        font-size: 60px !important;
+    }
+    .lh-lg-48{
+        line-height: 48px !important;
+    }
+    .lh-lg-60{
+        line-height: 75px !important;
+    }
+}
+@media screen and (min-width:1200px) {
+    .fav-list .bg-warning,
+    .eme-list .bg-danger{
+        width: 36px;
+        height: 36px;
+    }
+    .fs-xl-11{
+        font-size: 11px !important;
+    } 
+    .fs-xl-12{
+        font-size: 12px !important;
+    } 
+    .fs-xl-14{
+        font-size: 14px !important;
+    } 
+    .fs-xl-16{
+        font-size: 16px !important;
+    } 
+    .lh-xl-17{
+        line-height: 17px !important;
+    }
+    .lh-xl-20{
+        line-height: 20px !important;
+    }
+    .lh-xl-24{
+        line-height: 24px !important;
+    }
+}
